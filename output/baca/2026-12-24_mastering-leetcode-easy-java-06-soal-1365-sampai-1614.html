@@ -1,0 +1,1432 @@
+
+<section class="cover topik">
+  <div class="label">Daging · Riset Mendalam</div>
+  <h1>Mastering LeetCode Easy Java 06: Soal 1365 sampai 1614</h1>
+  <p class="subjudul">50 soal algoritma Easy berikutnya, dikelompokkan per pola: hitungan dan pengurutan, prefix dan satu lintasan, string, pencarian, matriks dan simulasi, matematika, bit, dan pohon, lengkap dengan kode Java yang sudah diuji</p>
+  <div class="dibuat">Dokumen dibuat 24 Desember 2026. Disusun dari riset berbagai sumber; rujukan tiap klaim
+  tercantum sebagai catatan kaki di akhir dokumen. Data dan angka berlaku per tanggal sumbernya.</div>
+</section><div class="toc">
+<ul>
+<li><a href="#pendahuluan">Pendahuluan</a><ul>
+<li><a href="#posisi-dalam-seri">Posisi dalam seri</a></li>
+<li><a href="#cara-membaca">Cara membaca</a></li>
+</ul>
+</li>
+<li><a href="#gambaran-besar">Gambaran Besar</a><ul>
+<li><a href="#peta-pola-volume-ini">Peta pola volume ini</a></li>
+<li><a href="#kerabat-dari-volume-sebelumnya">Kerabat dari volume sebelumnya</a></li>
+<li><a href="#bekal-java-tambahan">Bekal Java tambahan</a></li>
+</ul>
+</li>
+<li><a href="#hitungan-dan-pengurutan">Hitungan dan Pengurutan</a><ul>
+<li><a href="#1365-how-many-numbers-are-smaller-than-the-current-number">1365 · How Many Numbers Are Smaller Than the Current Number</a></li>
+<li><a href="#1370-increasing-decreasing-string">1370 · Increasing Decreasing String</a></li>
+<li><a href="#1394-find-lucky-integer-in-an-array">1394 · Find Lucky Integer in an Array</a></li>
+<li><a href="#1399-count-largest-group">1399 · Count Largest Group</a></li>
+<li><a href="#1403-minimum-subsequence-in-non-increasing-order">1403 · Minimum Subsequence in Non-Increasing Order</a></li>
+<li><a href="#1460-make-two-arrays-equal-by-reversing-subarrays">1460 · Make Two Arrays Equal by Reversing Subarrays</a></li>
+<li><a href="#1464-maximum-product-of-two-elements-in-an-array">1464 · Maximum Product of Two Elements in an Array</a></li>
+<li><a href="#1502-can-make-arithmetic-progression-from-sequence">1502 · Can Make Arithmetic Progression From Sequence</a></li>
+<li><a href="#1512-number-of-good-pairs">1512 · Number of Good Pairs</a></li>
+<li><a href="#1608-special-array-with-x-elements-greater-than-or-equal-x">1608 · Special Array With X Elements Greater Than or Equal X</a></li>
+</ul>
+</li>
+<li><a href="#prefix-dan-satu-lintasan">Prefix dan Satu Lintasan</a><ul>
+<li><a href="#1480-running-sum-of-1d-array">1480 · Running Sum of 1d Array</a></li>
+<li><a href="#1413-minimum-value-to-get-positive-step-by-step-sum">1413 · Minimum Value to Get Positive Step by Step Sum</a></li>
+<li><a href="#1422-maximum-score-after-splitting-a-string">1422 · Maximum Score After Splitting a String</a></li>
+<li><a href="#1588-sum-of-all-odd-length-subarrays">1588 · Sum of All Odd Length Subarrays</a></li>
+<li><a href="#1431-kids-with-the-greatest-number-of-candies">1431 · Kids With the Greatest Number of Candies</a></li>
+<li><a href="#1437-check-if-all-1s-are-at-least-length-k-places-away">1437 · Check If All 1's Are at Least Length K Places Away</a></li>
+<li><a href="#1446-consecutive-characters">1446 · Consecutive Characters</a></li>
+<li><a href="#1550-three-consecutive-odds">1550 · Three Consecutive Odds</a></li>
+<li><a href="#1475-final-prices-with-a-special-discount-in-a-shop">1475 · Final Prices With a Special Discount in a Shop</a></li>
+<li><a href="#1566-detect-pattern-of-length-m-repeated-k-or-more-times">1566 · Detect Pattern of Length M Repeated K or More Times</a></li>
+</ul>
+</li>
+<li><a href="#string">String</a><ul>
+<li><a href="#1374-generate-a-string-with-characters-that-have-odd-counts">1374 · Generate a String With Characters That Have Odd Counts</a></li>
+<li><a href="#1408-string-matching-in-an-array">1408 · String Matching in an Array</a></li>
+<li><a href="#1417-reformat-the-string">1417 · Reformat The String</a></li>
+<li><a href="#1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence">1455 · Check If a Word Occurs As a Prefix of Any Word in a Sentence</a></li>
+<li><a href="#1507-reformat-date">1507 · Reformat Date</a></li>
+<li><a href="#1528-shuffle-string">1528 · Shuffle String</a></li>
+<li><a href="#1544-make-the-string-great">1544 · Make The String Great</a></li>
+<li><a href="#1556-thousand-separator">1556 · Thousand Separator</a></li>
+<li><a href="#1576-replace-all-s-to-avoid-consecutive-repeating-characters">1576 · Replace All ?'s to Avoid Consecutive Repeating Characters</a></li>
+<li><a href="#1592-rearrange-spaces-between-words">1592 · Rearrange Spaces Between Words</a></li>
+<li><a href="#1614-maximum-nesting-depth-of-the-parentheses">1614 · Maximum Nesting Depth of the Parentheses</a></li>
+</ul>
+</li>
+<li><a href="#array-dan-pencarian">Array dan Pencarian</a><ul>
+<li><a href="#1385-find-the-distance-value-between-two-arrays">1385 · Find the Distance Value Between Two Arrays</a></li>
+<li><a href="#1389-create-target-array-in-the-given-order">1389 · Create Target Array in the Given Order</a></li>
+<li><a href="#1450-number-of-students-doing-homework-at-a-given-time">1450 · Number of Students Doing Homework at a Given Time</a></li>
+<li><a href="#1470-shuffle-the-array">1470 · Shuffle the Array</a></li>
+<li><a href="#1491-average-salary-excluding-the-minimum-and-maximum-salary">1491 · Average Salary Excluding the Minimum and Maximum Salary</a></li>
+<li><a href="#1534-count-good-triplets">1534 · Count Good Triplets</a></li>
+<li><a href="#1539-kth-missing-positive-number">1539 · Kth Missing Positive Number</a></li>
+</ul>
+</li>
+<li><a href="#matriks-dan-simulasi">Matriks dan Simulasi</a><ul>
+<li><a href="#1380-lucky-numbers-in-a-matrix">1380 · Lucky Numbers in a Matrix</a></li>
+<li><a href="#1572-matrix-diagonal-sum">1572 · Matrix Diagonal Sum</a></li>
+<li><a href="#1582-special-positions-in-a-binary-matrix">1582 · Special Positions in a Binary Matrix</a></li>
+<li><a href="#1436-destination-city">1436 · Destination City</a></li>
+<li><a href="#1496-path-crossing">1496 · Path Crossing</a></li>
+<li><a href="#1560-most-visited-sector-in-a-circular-track">1560 · Most Visited Sector in a Circular Track</a></li>
+<li><a href="#1598-crawler-log-folder">1598 · Crawler Log Folder</a></li>
+<li><a href="#1603-design-parking-system">1603 · Design Parking System</a></li>
+</ul>
+</li>
+<li><a href="#matematika-bit-dan-pohon">Matematika, Bit, dan Pohon</a><ul>
+<li><a href="#1486-xor-operation-in-an-array">1486 · XOR Operation in an Array</a></li>
+<li><a href="#1518-water-bottles">1518 · Water Bottles</a></li>
+<li><a href="#1523-count-odd-numbers-in-an-interval-range">1523 · Count Odd Numbers in an Interval Range</a></li>
+<li><a href="#1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree">1379 · Find a Corresponding Node of a Binary Tree in a Clone of That Tree</a></li>
+</ul>
+</li>
+<li><a href="#rencana-latihan">Rencana Latihan</a></li>
+<li><a href="#indeks-nomor-soal">Indeks Nomor Soal</a></li>
+<li><a href="#glosarium">Glosarium</a></li>
+<li><a href="#kesimpulan">Kesimpulan</a></li>
+</ul>
+</div>
+<h1 id="pendahuluan">Pendahuluan</h1>
+<p>Soal-soal di volume ini mulai memakai batas input yang kecil: 100 elemen, 500 karakter. Akibatnya, hampir semua solusi lurus akan diterima. Itu kabar baik sekaligus jebakan. Lolos dengan O(n²) tidak berarti ada yang dipelajari, sebab pola yang sama akan muncul lagi di soal Medium dengan 100.000 elemen.</p>
+<p>Karena itu, volume ini menonjolkan soal-soal yang punya <strong>dua tingkat jawaban</strong>: yang langsung terpikir, dan yang lebih tajam. Tiga alat paling sering menjadi pembedanya, yaitu <em>prefix sum</em> yang dibawa sambil berjalan, <em>monotonic stack</em>, dan menghitung <strong>sumbangan setiap elemen</strong> alih-alih menjumlahkan setiap kelompok.</p>
+<h2 id="posisi-dalam-seri">Posisi dalam seri</h2>
+<p>Seri ini membahas 760 soal algoritma Easy yang gratis di LeetCode, 50 soal per volume, urut nomor. Jumlah itu dihitung dari indeks komunitas Doocs per November 2026<sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup>. Volume 06 mencakup 50 soal dari nomor 1365 sampai 1614, sehingga totalnya menjadi 300 soal.</p>
+<h2 id="cara-membaca">Cara membaca</h2>
+<p>Susunannya sama dengan volume sebelumnya. Setiap soal berisi <strong>Soal</strong> (ditulis ulang dengan kata-kata dan contoh sendiri, teks resminya ada di tautan), <strong>Ide</strong>, <strong>Kode Java</strong>, <strong>Kompleksitas</strong>, dan <strong>Jebakan</strong>. Kode ditulis sebagai <em>method</em> yang tinggal ditempel ke dalam <code>class Solution</code>.</p>
+<p>Semua kode di bab soal diuji lokal dengan JDK 17 pada contoh di teks, kasus tepi, dan pembanding <em>brute force</em> dengan input acak. Kode ini tidak dikirim ke server LeetCode, jadi submit sendiri untuk mendapatkan status <em>Accepted</em>.</p>
+<div class="admonition praktik">
+<p class="admonition-title">Kerjakan dua kali</p>
+<p>Untuk soal yang bertanda dua solusi, tulis dulu versi lurusnya sampai benar. Lalu tanyakan: pekerjaan mana yang diulang? Versi keduanya hampir selalu lahir dari menghapus pengulangan itu.</p>
+</div>
+<h1 id="gambaran-besar">Gambaran Besar</h1>
+<h2 id="peta-pola-volume-ini">Peta pola volume ini</h2>
+<table>
+<thead>
+<tr>
+<th>Bab</th>
+<th>Sinyal di soal</th>
+<th>Alat yang dipikirkan pertama</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hitungan dan pengurutan</td>
+<td>"lebih kecil dari", "sama setelah diacak"</td>
+<td>tabel hitungan, urutkan</td>
+</tr>
+<tr>
+<td>Prefix dan lintasan</td>
+<td>"jumlah sejauh ini", "berturut-turut"</td>
+<td>satu loop dengan ringkasan</td>
+</tr>
+<tr>
+<td>String</td>
+<td>sisipkan, pindahkan, cocokkan awalan</td>
+<td><code>StringBuilder</code>, stack</td>
+</tr>
+<tr>
+<td>Array dan pencarian</td>
+<td>terurut, "ke-k yang hilang"</td>
+<td>binary search</td>
+</tr>
+<tr>
+<td>Matriks dan simulasi</td>
+<td>diagonal, jejak langkah, folder</td>
+<td>hitungan baris-kolom, set</td>
+</tr>
+<tr>
+<td>Matematika, bit, pohon</td>
+<td>botol, ganjil, salinan pohon</td>
+<td>rumus kecil, DFS berpasangan</td>
+</tr>
+</tbody>
+</table>
+<h2 id="kerabat-dari-volume-sebelumnya">Kerabat dari volume sebelumnya</h2>
+<table>
+<thead>
+<tr>
+<th>Soal di sini</th>
+<th>Kerabat</th>
+<th>Yang baru</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1475 Final Prices</td>
+<td>496 Next Greater Element</td>
+<td>mencari yang lebih kecil atau sama</td>
+</tr>
+<tr>
+<td>1480 Running Sum</td>
+<td>303 Range Sum Query</td>
+<td>prefix sum berdiri sendiri</td>
+</tr>
+<tr>
+<td>1512 Number of Good Pairs</td>
+<td>1128 Domino Pairs</td>
+<td>pola hitung pasangan yang sama</td>
+</tr>
+<tr>
+<td>1544 Make The String Great</td>
+<td>1047 Remove Adjacent Duplicates</td>
+<td>pasangannya beda ukuran huruf</td>
+</tr>
+<tr>
+<td>1614 Maximum Nesting Depth</td>
+<td>1021 Outermost Parentheses</td>
+<td>catat kedalaman terbesar</td>
+</tr>
+<tr>
+<td>1446 Consecutive Characters</td>
+<td>485 Max Consecutive Ones</td>
+<td>berlaku untuk semua huruf</td>
+</tr>
+<tr>
+<td>1408 String Matching</td>
+<td>796 Rotate String</td>
+<td>potongan string dengan <code>contains</code></td>
+</tr>
+<tr>
+<td>1365 Smaller Numbers</td>
+<td>1331 Rank Transform</td>
+<td>peringkat tanpa membuang kembar</td>
+</tr>
+</tbody>
+</table>
+<h2 id="bekal-java-tambahan">Bekal Java tambahan</h2>
+<p><strong><code>TreeSet</code> menjawab pertanyaan "terdekat".</strong> <code>ceiling(x)</code> memberi elemen terkecil yang tidak kurang dari <code>x</code>, dan <code>floor(x)</code> memberi elemen terbesar yang tidak lebih dari <code>x</code>. Keduanya mengembalikan <code>null</code> bila tidak ada, jadi simpan ke <code>Integer</code>, bukan <code>int</code>.</p>
+<p><strong><code>repeat</code> membuat string berulang.</strong> <code>" ".repeat(3)</code> menghasilkan tiga spasi, dan <code>repeat(0)</code> menghasilkan string kosong tanpa galat.</p>
+<p><strong><code>ArrayDeque</code> untuk stack.</strong> <code>push</code>, <code>pop</code>, dan <code>peek</code> bekerja di ujung depan. Kelas lama <code>Stack</code> masih bisa dipakai, tetapi dokumentasi Java sendiri menyarankan <code>Deque</code>.</p>
+<p>Kelas berikut disediakan LeetCode untuk soal pohon:</p>
+<pre><code class="language-text">class TreeNode {
+    int val;
+    TreeNode left, right;
+    TreeNode() {}
+    TreeNode(int val) { this.val = val; }
+}
+</code></pre>
+<h1 id="hitungan-dan-pengurutan">Hitungan dan Pengurutan</h1>
+<h2 id="1365-how-many-numbers-are-smaller-than-the-current-number">1365 · How Many Numbers Are Smaller Than the Current Number</h2>
+<p><a href="https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/">Buka soal</a></p>
+<p><strong>Soal.</strong> Untuk setiap angka, hitung berapa angka lain yang lebih kecil. Contoh: <code>[7, 3, 7, 5]</code> menghasilkan <code>[2, 0, 2, 1]</code>.</p>
+<p><strong>Ide.</strong> Nilainya hanya 0 sampai 100. Hitung kemunculan setiap nilai, lalu jumlahkan secara kumulatif. Sesudah itu, "berapa yang lebih kecil dari <code>x</code>" tinggal dibaca dari tabel.</p>
+<pre><code class="language-java">public int[] smallerNumbersThanCurrent(int[] nums) {
+    int[] kurangDari = new int[102];
+    for (int x : nums) kurangDari[x + 1]++;
+    for (int v = 1; v &lt; 102; v++) kurangDari[v] += kurangDari[v - 1];
+    int[] hasil = new int[nums.length];
+    for (int i = 0; i &lt; nums.length; i++) hasil[i] = kurangDari[nums[i]];
+    return hasil;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n + 101), memori O(101). Versi lurus dengan dua loop O(n²).</p>
+<p><strong>Jebakan.</strong> Menyimpan hitungan di <code>x + 1</code> membuat <code>kurangDari[x]</code> otomatis tidak memuat <code>x</code> sendiri. Tanpa geseran itu, Anda mendapat "lebih kecil atau sama".</p>
+<h2 id="1370-increasing-decreasing-string">1370 · Increasing Decreasing String</h2>
+<p><a href="https://leetcode.com/problems/increasing-decreasing-string/">Buka soal</a></p>
+<p><strong>Soal.</strong> Ambil huruf dari yang terkecil ke yang terbesar, masing-masing sekali, lalu dari yang terbesar ke yang terkecil. Ulangi sampai habis. Contoh: <code>"aabbc"</code> menghasilkan <code>"abcba"</code>.</p>
+<p><strong>Ide.</strong> Yang penting hanya jumlah setiap huruf. Sapu tabel 26 huruf bolak-balik, dan ambil satu dari setiap huruf yang masih tersisa.</p>
+<pre><code class="language-java">public String sortString(String s) {
+    int[] sisa = new int[26];
+    for (char c : s.toCharArray()) sisa[c - 'a']++;
+    StringBuilder hasil = new StringBuilder();
+    while (hasil.length() &lt; s.length()) {
+        for (int i = 0; i &lt; 26; i++) {
+            if (sisa[i]-- &gt; 0) hasil.append((char) ('a' + i));
+        }
+        for (int i = 25; i &gt;= 0; i--) {
+            if (sisa[i]-- &gt; 0) hasil.append((char) ('a' + i));
+        }
+    }
+    return hasil.toString();
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(26 × n) terburuk, memori O(1) di luar hasil.</p>
+<p><strong>Jebakan.</strong> Hitungan yang sudah habis terus menjadi negatif, dan itu aman karena syaratnya <code>&gt; 0</code>.</p>
+<h2 id="1394-find-lucky-integer-in-an-array">1394 · Find Lucky Integer in an Array</h2>
+<p><a href="https://leetcode.com/problems/find-lucky-integer-in-an-array/">Buka soal</a></p>
+<p><strong>Soal.</strong> Angka beruntung adalah angka yang jumlah kemunculannya sama dengan nilainya. Kembalikan yang terbesar, atau −1. Contoh: <code>[3, 1, 3, 3]</code> menghasilkan 3.</p>
+<p><strong>Ide.</strong> Hitung kemunculannya, lalu periksa dari nilai terbesar.</p>
+<pre><code class="language-java">public int findLucky(int[] arr) {
+    int[] hitung = new int[501];
+    for (int x : arr) hitung[x]++;
+    for (int v = 500; v &gt; 0; v--) {
+        if (hitung[v] == v) return v;
+    }
+    return -1;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n + 500), memori O(500).</p>
+<p><strong>Jebakan.</strong> Berhentilah di 1. Nilai 0 yang tidak pernah muncul punya hitungan 0, sehingga akan dianggap beruntung.</p>
+<h2 id="1399-count-largest-group">1399 · Count Largest Group</h2>
+<p><a href="https://leetcode.com/problems/count-largest-group/">Buka soal</a></p>
+<p><strong>Soal.</strong> Kelompokkan angka 1 sampai <code>n</code> menurut jumlah digitnya. Berapa kelompok yang ukurannya terbesar? Contoh: <code>n = 11</code> menghasilkan 2, yaitu kelompok <code>{1, 10}</code> dan <code>{2, 11}</code>.</p>
+<p><strong>Ide.</strong> Jumlah digit <code>i</code> adalah jumlah digit <code>i / 10</code> ditambah digit terakhirnya, dan nilai pertama itu sudah pernah dihitung. Untuk <code>n</code> sampai 10.000, jumlah digitnya paling besar 36.</p>
+<pre><code class="language-java">public int countLargestGroup(int n) {
+    int[] jumlahDigit = new int[n + 1];
+    int[] ukuran = new int[37];
+    int terbesar = 0;
+    for (int i = 1; i &lt;= n; i++) {
+        jumlahDigit[i] = jumlahDigit[i / 10] + i % 10;
+        terbesar = Math.max(terbesar, ++ukuran[jumlahDigit[i]]);
+    }
+    int kelompok = 0;
+    for (int u : ukuran) if (u == terbesar) kelompok++;
+    return kelompok;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(n).</p>
+<p><strong>Jebakan.</strong> Yang diminta adalah <strong>banyaknya kelompok</strong> terbesar, bukan ukurannya.</p>
+<h2 id="1403-minimum-subsequence-in-non-increasing-order">1403 · Minimum Subsequence in Non-Increasing Order</h2>
+<p><a href="https://leetcode.com/problems/minimum-subsequence-in-non-increasing-order/">Buka soal</a></p>
+<p><strong>Soal.</strong> Ambil sesedikit mungkin angka sehingga jumlahnya <strong>lebih besar</strong> daripada jumlah sisanya. Contoh: <code>[5, 1, 4, 2]</code> menghasilkan <code>[5, 4]</code>.</p>
+<p><strong>Ide.</strong> Untuk jumlah besar dengan sedikit angka, ambil dari yang terbesar. Mengganti angka mana pun dengan yang lebih kecil tidak pernah membantu.</p>
+<pre><code class="language-java">public List&lt;Integer&gt; minSubsequence(int[] nums) {
+    Arrays.sort(nums);
+    int sisa = 0, terambil = 0;
+    for (int x : nums) sisa += x;
+    List&lt;Integer&gt; hasil = new ArrayList&lt;&gt;();
+    for (int i = nums.length - 1; terambil &lt;= sisa; i--) {
+        terambil += nums[i];
+        sisa -= nums[i];
+        hasil.add(nums[i]);
+    }
+    return hasil;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n log n), memori O(1) di luar hasil dan pengurutan.</p>
+<p><strong>Jebakan.</strong> Syaratnya <strong>lebih besar</strong>, jadi loop berlanjut selama masih sama.</p>
+<h2 id="1460-make-two-arrays-equal-by-reversing-subarrays">1460 · Make Two Arrays Equal by Reversing Subarrays</h2>
+<p><a href="https://leetcode.com/problems/make-two-arrays-equal-by-reversing-subarrays/">Buka soal</a></p>
+<p><strong>Soal.</strong> Anda boleh membalik potongan mana pun dari <code>arr</code>, berapa kali pun. Bisakah <code>arr</code> menjadi <code>target</code>?</p>
+<p><strong>Ide.</strong> Membalik potongan berisi dua elemen sama dengan menukar dua tetangga. Dengan menukar tetangga berulang kali, semua urutan bisa dicapai, persis seperti <em>bubble sort</em>. Jadi syaratnya hanya satu: isinya sama.</p>
+<pre><code class="language-java">public boolean canBeEqual(int[] target, int[] arr) {
+    int[] saldo = new int[1001];
+    for (int i = 0; i &lt; arr.length; i++) {
+        saldo[target[i]]++;
+        saldo[arr[i]]--;
+    }
+    for (int s : saldo) if (s != 0) return false;
+    return true;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n + 1000), memori O(1000).</p>
+<p><strong>Jebakan.</strong> Membandingkan set saja tidak cukup, karena jumlah kemunculannya juga harus sama.</p>
+<h2 id="1464-maximum-product-of-two-elements-in-an-array">1464 · Maximum Product of Two Elements in an Array</h2>
+<p><a href="https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/">Buka soal</a></p>
+<p><strong>Soal.</strong> Pilih dua posisi berbeda dan maksimalkan <code>(a - 1) * (b - 1)</code>.</p>
+<p><strong>Ide.</strong> Semua angka minimal 1, jadi kedua faktornya tidak pernah negatif. Dua angka terbesar pasti memberi hasil terbaik.</p>
+<pre><code class="language-java">public int maxProduct(int[] nums) {
+    int pertama = 0, kedua = 0;
+    for (int x : nums) {
+        if (x &gt; pertama) {
+            kedua = pertama;
+            pertama = x;
+        } else if (x &gt; kedua) {
+            kedua = x;
+        }
+    }
+    return (pertama - 1) * (kedua - 1);
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1).</p>
+<p><strong>Jebakan.</strong> Bila angka terbesarnya kembar, keduanya boleh dipakai. Cabang <code>else if</code> menanganinya, karena <code>x == pertama</code> tetap lebih besar daripada <code>kedua</code>.</p>
+<h2 id="1502-can-make-arithmetic-progression-from-sequence">1502 · Can Make Arithmetic Progression From Sequence</h2>
+<p><a href="https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence/">Buka soal</a></p>
+<p><strong>Soal.</strong> Bisakah angka-angka ini disusun menjadi deret dengan selisih tetap? Contoh: <code>[7, 1, 4]</code> ya, menjadi 1, 4, 7.</p>
+<p><strong>Ide.</strong> Deret aritmetika selalu naik, turun, atau tetap. Jadi cukup periksa urutan terurutnya.</p>
+<pre><code class="language-java">public boolean canMakeArithmeticProgression(int[] arr) {
+    Arrays.sort(arr);
+    int beda = arr[1] - arr[0];
+    for (int i = 2; i &lt; arr.length; i++) {
+        if (arr[i] - arr[i - 1] != beda) return false;
+    }
+    return true;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n log n). Versi O(n) menghitung bedanya dari <code>(maks - min) / (n - 1)</code>, lalu memastikan setiap suku yang seharusnya ada memang ada di dalam set.</p>
+<p><strong>Jebakan.</strong> Semua angka sama juga deret aritmetika, dengan beda 0. Versi O(n) harus menangani kasus ini secara terpisah agar tidak membagi dengan nol.</p>
+<h2 id="1512-number-of-good-pairs">1512 · Number of Good Pairs</h2>
+<p><a href="https://leetcode.com/problems/number-of-good-pairs/">Buka soal</a></p>
+<p><strong>Soal.</strong> Hitung pasangan posisi yang berisi angka sama. Contoh: <code>[2, 2, 2]</code> menghasilkan 3.</p>
+<p><strong>Ide.</strong> Setiap angka baru berpasangan dengan semua kembarannya yang sudah lewat.</p>
+<pre><code class="language-java">public int numIdenticalPairs(int[] nums) {
+    int[] terlihat = new int[101];
+    int pasangan = 0;
+    for (int x : nums) pasangan += terlihat[x]++;
+    return pasangan;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(101).</p>
+<p><strong>Jebakan.</strong> <code>terlihat[x]++</code> memberi nilai <strong>sebelum</strong> ditambah. Dengan <code>++terlihat[x]</code>, setiap angka ikut berpasangan dengan dirinya sendiri.</p>
+<h2 id="1608-special-array-with-x-elements-greater-than-or-equal-x">1608 · Special Array With X Elements Greater Than or Equal X</h2>
+<p><a href="https://leetcode.com/problems/special-array-with-x-elements-greater-than-or-equal-x/">Buka soal</a></p>
+<p><strong>Soal.</strong> Cari <code>x</code> sehingga tepat <code>x</code> angka bernilai minimal <code>x</code>. Bila tidak ada, kembalikan −1. Contoh: <code>[4, 1, 5]</code> menghasilkan 2, karena ada tepat dua angka yang minimal 2.</p>
+<p><strong>Ide.</strong> Nilai <code>x</code> tidak mungkin melebihi <code>n</code>. Jadi semua angka di atas <code>n</code> boleh dianggap <code>n</code>. Hitung kemunculannya, lalu jumlahkan dari kanan sambil mencari titik temunya.</p>
+<pre><code class="language-java">public int specialArray(int[] nums) {
+    int n = nums.length;
+    int[] hitung = new int[n + 1];
+    for (int v : nums) hitung[Math.min(v, n)]++;
+    int minimalX = 0;
+    for (int x = n; x &gt; 0; x--) {
+        minimalX += hitung[x];
+        if (minimalX == x) return x;
+    }
+    return -1;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(n).</p>
+<p><strong>Jebakan.</strong> <code>x</code> tidak harus ada di dalam array. Pada contoh di atas, angka 2 memang tidak muncul.</p>
+<h1 id="prefix-dan-satu-lintasan">Prefix dan Satu Lintasan</h1>
+<h2 id="1480-running-sum-of-1d-array">1480 · Running Sum of 1d Array</h2>
+<p><a href="https://leetcode.com/problems/running-sum-of-1d-array/">Buka soal</a></p>
+<p><strong>Soal.</strong> Ganti setiap elemen dengan jumlah semua elemen sampai posisinya. Contoh: <code>[3, 1, 2]</code> menghasilkan <code>[3, 4, 6]</code>.</p>
+<p><strong>Ide.</strong> Jumlah sampai <code>i</code> adalah jumlah sampai <code>i - 1</code> ditambah satu elemen.</p>
+<pre><code class="language-java">public int[] runningSum(int[] nums) {
+    for (int i = 1; i &lt; nums.length; i++) nums[i] += nums[i - 1];
+    return nums;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1).</p>
+<p><strong>Jebakan.</strong> Versi ini mengubah input. Di pekerjaan nyata, tulis ke array baru kecuali pemanggilnya tahu.</p>
+<h2 id="1413-minimum-value-to-get-positive-step-by-step-sum">1413 · Minimum Value to Get Positive Step by Step Sum</h2>
+<p><a href="https://leetcode.com/problems/minimum-value-to-get-positive-step-by-step-sum/">Buka soal</a></p>
+<p><strong>Soal.</strong> Berapa nilai awal positif terkecil agar jumlah berjalannya tidak pernah kurang dari 1? Contoh: <code>[-2, 3, -4]</code> menghasilkan 4.</p>
+<p><strong>Ide.</strong> Nilai awal hanya menggeser seluruh lintasan ke atas. Jadi cari <strong>titik terendah</strong> lintasan yang dimulai dari 0, lalu geser agar titik itu menjadi 1.</p>
+<pre><code class="language-java">public int minStartValue(int[] nums) {
+    int jumlah = 0, terendah = 0;
+    for (int x : nums) {
+        jumlah += x;
+        terendah = Math.min(terendah, jumlah);
+    }
+    return 1 - terendah;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1).</p>
+<p><strong>Jebakan.</strong> <code>terendah</code> dimulai dari 0, karena nilai awalnya sendiri harus positif walaupun semua angkanya positif.</p>
+<h2 id="1422-maximum-score-after-splitting-a-string">1422 · Maximum Score After Splitting a String</h2>
+<p><a href="https://leetcode.com/problems/maximum-score-after-splitting-a-string/">Buka soal</a></p>
+<p><strong>Soal.</strong> Potong string biner menjadi dua bagian yang tidak kosong. Skornya adalah banyaknya <code>0</code> di kiri ditambah banyaknya <code>1</code> di kanan. Berapa skor terbesar? Contoh: <code>"0100"</code> menghasilkan 2.</p>
+<p><strong>Ide.</strong> Mulai dengan semua huruf di kanan, sehingga skornya sama dengan jumlah seluruh <code>1</code>. Setiap kali satu huruf pindah ke kiri, skornya naik satu bila <code>0</code>, turun satu bila <code>1</code>.</p>
+<pre><code class="language-java">public int maxScore(String s) {
+    int skor = 0;
+    for (char c : s.toCharArray()) skor += c - '0';
+    int terbaik = 0;
+    for (int i = 0; i &lt; s.length() - 1; i++) {
+        skor += s.charAt(i) == '0' ? 1 : -1;
+        terbaik = Math.max(terbaik, skor);
+    }
+    return terbaik;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1).</p>
+<p><strong>Jebakan.</strong> Loop berhenti sebelum huruf terakhir, karena bagian kanan tidak boleh kosong.</p>
+<h2 id="1588-sum-of-all-odd-length-subarrays">1588 · Sum of All Odd Length Subarrays</h2>
+<p><a href="https://leetcode.com/problems/sum-of-all-odd-length-subarrays/">Buka soal</a></p>
+<p><strong>Soal.</strong> Jumlahkan isi semua potongan berurutan yang panjangnya ganjil. Contoh: <code>[1, 2, 3]</code> menghasilkan 12, yaitu 1 + 2 + 3 dari potongan tunggal dan 6 dari seluruh array.</p>
+<p><strong>Ide.</strong> Balik pertanyaannya: <strong>di berapa potongan ganjil elemen ini muncul?</strong> Ada <code>i + 1</code> pilihan awal dan <code>n - i</code> pilihan akhir, jadi elemen ke-<code>i</code> berada di <code>(i + 1) * (n - i)</code> potongan. Separuhnya, dibulatkan ke atas, berpanjang ganjil.</p>
+<pre><code class="language-java">public int sumOddLengthSubarrays(int[] arr) {
+    int n = arr.length, total = 0;
+    for (int i = 0; i &lt; n; i++) {
+        int potongan = (i + 1) * (n - i);
+        total += (potongan + 1) / 2 * arr[i];
+    }
+    return total;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1). Versi lurusnya O(n²) dengan jumlah berjalan.</p>
+<p><strong>Jebakan.</strong> Pembulatannya ke <strong>atas</strong>. Potongan tunggal berpanjang ganjil, sehingga yang ganjil tidak pernah kalah banyak.</p>
+<div class="admonition catatan">
+<p class="admonition-title">Teknik sumbangan</p>
+<p>Menghitung sumbangan setiap elemen, bukan isi setiap kelompok, sering menurunkan O(n²) menjadi O(n). Soal yang meminta "jumlah dari semua subarray" hampir selalu layak dicoba dari arah ini.</p>
+</div>
+<h2 id="1431-kids-with-the-greatest-number-of-candies">1431 · Kids With the Greatest Number of Candies</h2>
+<p><a href="https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/">Buka soal</a></p>
+<p><strong>Soal.</strong> Bila seorang anak mendapat seluruh permen tambahan, apakah ia menjadi yang terbanyak (boleh seri)? Jawab untuk setiap anak.</p>
+<p><strong>Ide.</strong> Cukup bandingkan dengan maksimum yang sekarang.</p>
+<pre><code class="language-java">public List&lt;Boolean&gt; kidsWithCandies(int[] candies, int extraCandies) {
+    int maks = 0;
+    for (int c : candies) maks = Math.max(maks, c);
+    List&lt;Boolean&gt; hasil = new ArrayList&lt;&gt;();
+    for (int c : candies) hasil.add(c + extraCandies &gt;= maks);
+    return hasil;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1) di luar hasil.</p>
+<p><strong>Jebakan.</strong> Permen tambahannya tidak berpindah antaranak. Setiap anak dinilai secara terpisah.</p>
+<h2 id="1437-check-if-all-1s-are-at-least-length-k-places-away">1437 · Check If All 1's Are at Least Length K Places Away</h2>
+<p><a href="https://leetcode.com/problems/check-if-all-1s-are-at-least-length-k-places-away/">Buka soal</a></p>
+<p><strong>Soal.</strong> Apakah di antara setiap dua angka 1 terdapat minimal <code>k</code> angka lain?</p>
+<p><strong>Ide.</strong> Cukup periksa angka 1 yang <strong>berurutan</strong>, karena yang lebih jauh pasti lebih longgar.</p>
+<pre><code class="language-java">public boolean kLengthApart(int[] nums, int k) {
+    int terakhir = -1;
+    for (int i = 0; i &lt; nums.length; i++) {
+        if (nums[i] == 0) continue;
+        if (terakhir &gt;= 0 &amp;&amp; i - terakhir - 1 &lt; k) return false;
+        terakhir = i;
+    }
+    return true;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1).</p>
+<p><strong>Jebakan.</strong> Yang dihitung adalah elemen <strong>di antaranya</strong>, jadi selisih indeks harus dikurangi satu.</p>
+<h2 id="1446-consecutive-characters">1446 · Consecutive Characters</h2>
+<p><a href="https://leetcode.com/problems/consecutive-characters/">Buka soal</a></p>
+<p><strong>Soal.</strong> Berapa panjang deretan huruf sama yang terpanjang? Contoh: <code>"saattt"</code> menghasilkan 3.</p>
+<p><strong>Ide.</strong> Perpanjang deretan bila hurufnya sama, mulai lagi dari 1 bila berganti.</p>
+<pre><code class="language-java">public int maxPower(String s) {
+    int terpanjang = 1, sekarang = 1;
+    for (int i = 1; i &lt; s.length(); i++) {
+        sekarang = s.charAt(i) == s.charAt(i - 1) ? sekarang + 1 : 1;
+        terpanjang = Math.max(terpanjang, sekarang);
+    }
+    return terpanjang;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1).</p>
+<p><strong>Jebakan.</strong> Memperbarui maksimum hanya saat huruf berganti melewatkan deretan terakhir.</p>
+<h2 id="1550-three-consecutive-odds">1550 · Three Consecutive Odds</h2>
+<p><a href="https://leetcode.com/problems/three-consecutive-odds/">Buka soal</a></p>
+<p><strong>Soal.</strong> Adakah tiga bilangan ganjil yang berurutan posisinya?</p>
+<p><strong>Ide.</strong> Pola yang sama dengan soal sebelumnya, dengan syarat berhenti begitu mencapai tiga.</p>
+<pre><code class="language-java">public boolean threeConsecutiveOdds(int[] arr) {
+    int deret = 0;
+    for (int x : arr) {
+        deret = x % 2 == 1 ? deret + 1 : 0;
+        if (deret == 3) return true;
+    }
+    return false;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1).</p>
+<p><strong>Jebakan.</strong> Maksudnya tiga posisi berurutan yang ganjil, bukan bilangan ganjil berurutan seperti 3, 5, 7.</p>
+<h2 id="1475-final-prices-with-a-special-discount-in-a-shop">1475 · Final Prices With a Special Discount in a Shop</h2>
+<p><a href="https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/">Buka soal</a></p>
+<p><strong>Soal.</strong> Potongan harga setiap barang adalah harga barang pertama di kanannya yang <strong>lebih murah atau sama</strong>. Hitung semua harga akhirnya. Contoh: <code>[9, 4, 7, 4]</code> menghasilkan <code>[5, 0, 3, 4]</code>.</p>
+<p><strong>Ide.</strong> Versi lurus memindai ke kanan untuk setiap barang. Yang lebih tajam memakai <em>monotonic stack</em>: simpan barang yang masih menunggu potongan. Saat datang harga baru, semua penunggu yang harganya tidak lebih murah langsung mendapat potongannya.</p>
+<pre><code class="language-java">public int[] finalPrices(int[] prices) {
+    int[] hasil = prices.clone();
+    Deque&lt;Integer&gt; menunggu = new ArrayDeque&lt;&gt;();
+    for (int i = 0; i &lt; prices.length; i++) {
+        while (!menunggu.isEmpty() &amp;&amp; prices[menunggu.peek()] &gt;= prices[i]) {
+            hasil[menunggu.pop()] -= prices[i];
+        }
+        menunggu.push(i);
+    }
+    return hasil;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(n).</p>
+<p><strong>Jebakan.</strong> Simpan <strong>indeks</strong>, bukan harga, karena hasilnya harus ditulis ke posisi asalnya. Tanda <code>&gt;=</code> penting, sebab harga yang sama juga memberi potongan.</p>
+<div class="admonition konteks">
+<p class="admonition-title">Mengapa while di dalam for tetap O(n)</p>
+<p>Hitung operasinya, bukan loopnya. Setiap indeks masuk ke stack tepat sekali dan keluar paling banyak sekali, sehingga totalnya tidak lebih dari <code>2n</code> operasi<sup id="fnref:2"><a class="footnote-ref" href="#fn:2">2</a></sup>.</p>
+</div>
+<h2 id="1566-detect-pattern-of-length-m-repeated-k-or-more-times">1566 · Detect Pattern of Length M Repeated K or More Times</h2>
+<p><a href="https://leetcode.com/problems/detect-pattern-of-length-m-repeated-k-or-more-times/">Buka soal</a></p>
+<p><strong>Soal.</strong> Adakah pola sepanjang <code>m</code> yang muncul minimal <code>k</code> kali berturut-turut? Contoh: <code>[3, 1, 2, 1, 2]</code> dengan <code>m = 2</code> dan <code>k = 2</code> ya.</p>
+<p><strong>Ide.</strong> Pola yang berulang berarti setiap elemen sama dengan elemen <code>m</code> posisi sesudahnya. Bila kesamaan itu terjadi <code>(k - 1) * m</code> kali berturut-turut, polanya muncul <code>k</code> kali.</p>
+<pre><code class="language-java">public boolean containsPattern(int[] arr, int m, int k) {
+    int cocok = 0;
+    for (int i = 0; i + m &lt; arr.length; i++) {
+        cocok = arr[i] == arr[i + m] ? cocok + 1 : 0;
+        if (cocok == (k - 1) * m) return true;
+    }
+    return false;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1).</p>
+<p><strong>Jebakan.</strong> Targetnya <code>(k - 1) * m</code>, bukan <code>k * m</code>, karena kemunculan pertama tidak punya pembanding di belakangnya.</p>
+<h1 id="string">String</h1>
+<h2 id="1374-generate-a-string-with-characters-that-have-odd-counts">1374 · Generate a String With Characters That Have Odd Counts</h2>
+<p><a href="https://leetcode.com/problems/generate-a-string-with-characters-that-have-odd-counts/">Buka soal</a></p>
+<p><strong>Soal.</strong> Buat string sepanjang <code>n</code> yang setiap hurufnya muncul sebanyak bilangan ganjil.</p>
+<p><strong>Ide.</strong> Bila <code>n</code> ganjil, satu huruf cukup. Bila genap, pecah menjadi <code>n - 1</code> dan 1, yang keduanya ganjil.</p>
+<pre><code class="language-java">public String generateTheString(int n) {
+    return n % 2 == 1 ? &quot;a&quot;.repeat(n) : &quot;a&quot;.repeat(n - 1) + &quot;b&quot;;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(n).</p>
+<p><strong>Jebakan.</strong> Soal "buat apa saja yang memenuhi syarat" sering punya jawaban sangat sederhana. Jangan mencari yang indah.</p>
+<h2 id="1408-string-matching-in-an-array">1408 · String Matching in an Array</h2>
+<p><a href="https://leetcode.com/problems/string-matching-in-an-array/">Buka soal</a></p>
+<p><strong>Soal.</strong> Kumpulkan setiap kata yang menjadi bagian dari kata lain. Contoh: <code>["api", "sapi", "kuda"]</code> menghasilkan <code>["api"]</code>.</p>
+<p><strong>Ide.</strong> Paling banyak 100 kata berukuran 30 huruf, jadi bandingkan semua pasangan.</p>
+<pre><code class="language-java">public List&lt;String&gt; stringMatching(String[] words) {
+    List&lt;String&gt; hasil = new ArrayList&lt;&gt;();
+    for (String a : words) {
+        for (String b : words) {
+            if (!a.equals(b) &amp;&amp; b.contains(a)) {
+                hasil.add(a);
+                break;
+            }
+        }
+    }
+    return hasil;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(k² × L²) terburuk untuk <code>k</code> kata sepanjang <code>L</code>, memori O(1) di luar hasil.</p>
+<p><strong>Jebakan.</strong> Tanpa <code>break</code>, kata yang ada di dua kata lain akan masuk dua kali.</p>
+<h2 id="1417-reformat-the-string">1417 · Reformat The String</h2>
+<p><a href="https://leetcode.com/problems/reformat-the-string/">Buka soal</a></p>
+<p><strong>Soal.</strong> Susun ulang agar huruf dan angka berselang-seling, atau kembalikan string kosong bila mustahil. Contoh: <code>"ab1"</code> menghasilkan <code>"a1b"</code>.</p>
+<p><strong>Ide.</strong> Selang-seling hanya mungkin bila jumlahnya berselisih paling banyak satu. Kelompok yang <strong>lebih banyak</strong> harus mengisi posisi genap (0, 2, 4, ...), dan yang lain mengisi posisi ganjil.</p>
+<pre><code class="language-java">public String reformat(String s) {
+    int angka = 0;
+    for (char c : s.toCharArray()) if (Character.isDigit(c)) angka++;
+    int huruf = s.length() - angka;
+    if (Math.abs(angka - huruf) &gt; 1) return &quot;&quot;;
+    int posAngka = angka &gt; huruf ? 0 : 1, posHuruf = 1 - posAngka;
+    char[] hasil = new char[s.length()];
+    for (char c : s.toCharArray()) {
+        if (Character.isDigit(c)) {
+            hasil[posAngka] = c;
+            posAngka += 2;
+        } else {
+            hasil[posHuruf] = c;
+            posHuruf += 2;
+        }
+    }
+    return new String(hasil);
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(n).</p>
+<p><strong>Jebakan.</strong> Memulai dari kelompok yang lebih sedikit menyisakan dua karakter sejenis di ujung.</p>
+<h2 id="1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence">1455 · Check If a Word Occurs As a Prefix of Any Word in a Sentence</h2>
+<p><a href="https://leetcode.com/problems/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/">Buka soal</a></p>
+<p><strong>Soal.</strong> Kata ke berapa (mulai dari 1) yang pertama kali diawali <code>searchWord</code>? Kembalikan −1 bila tidak ada.</p>
+<p><strong>Ide.</strong> Pecah kalimatnya, lalu cek dengan <code>startsWith</code>.</p>
+<pre><code class="language-java">public int isPrefixOfWord(String sentence, String searchWord) {
+    String[] kata = sentence.split(&quot; &quot;);
+    for (int i = 0; i &lt; kata.length; i++) {
+        if (kata[i].startsWith(searchWord)) return i + 1;
+    }
+    return -1;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(n).</p>
+<p><strong>Jebakan.</strong> <code>contains</code> salah, karena menerima kecocokan di tengah kata.</p>
+<h2 id="1507-reformat-date">1507 · Reformat Date</h2>
+<p><a href="https://leetcode.com/problems/reformat-date/">Buka soal</a></p>
+<p><strong>Soal.</strong> Ubah tanggal seperti <code>"6th Jun 2052"</code> menjadi <code>"2052-06-06"</code>.</p>
+<p><strong>Ide.</strong> Pecah menjadi tiga bagian. Nomor bulan bisa dicari dari posisinya dalam satu string berisi semua singkatan bulan.</p>
+<pre><code class="language-java">public String reformatDate(String date) {
+    String[] b = date.split(&quot; &quot;);
+    int hari = Integer.parseInt(b[0].substring(0, b[0].length() - 2));
+    int bulan = &quot;JanFebMarAprMayJunJulAugSepOctNovDec&quot;.indexOf(b[1]) / 3 + 1;
+    return String.format(&quot;%s-%02d-%02d&quot;, b[2], bulan, hari);
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> O(1).</p>
+<p><strong>Jebakan.</strong> Akhiran <code>st</code>, <code>nd</code>, <code>rd</code>, dan <code>th</code> selalu dua huruf, jadi tidak perlu dibedakan. Bulan dan hari harus dua digit.</p>
+<div class="admonition konteks">
+<p class="admonition-title">Mengapa tahun ditulis lebih dulu</p>
+<p>Format <code>YYYY-MM-DD</code> mengikuti ISO 8601. Karena satuan terbesar ada di depan, mengurutkannya sebagai teks biasa juga mengurutkannya menurut waktu<sup id="fnref:3"><a class="footnote-ref" href="#fn:3">3</a></sup>.</p>
+</div>
+<h2 id="1528-shuffle-string">1528 · Shuffle String</h2>
+<p><a href="https://leetcode.com/problems/shuffle-string/">Buka soal</a></p>
+<p><strong>Soal.</strong> Huruf ke-<code>i</code> harus pindah ke posisi <code>indices[i]</code>. Kembalikan hasilnya. Contoh: <code>"iops"</code> dengan <code>[3, 1, 2, 0]</code> menghasilkan <code>"sopi"</code>.</p>
+<p><strong>Ide.</strong> Tulis langsung setiap huruf ke posisi tujuannya di array baru.</p>
+<pre><code class="language-java">public String restoreString(String s, int[] indices) {
+    char[] hasil = new char[s.length()];
+    for (int i = 0; i &lt; indices.length; i++) hasil[indices[i]] = s.charAt(i);
+    return new String(hasil);
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(n).</p>
+<p><strong>Jebakan.</strong> Arahnya mudah tertukar. <code>hasil[i] = s.charAt(indices[i])</code> adalah kebalikannya.</p>
+<h2 id="1544-make-the-string-great">1544 · Make The String Great</h2>
+<p><a href="https://leetcode.com/problems/make-the-string-great/">Buka soal</a></p>
+<p><strong>Soal.</strong> Hapus pasangan bersebelahan yang hurufnya sama tetapi beda ukuran, seperti <code>aA</code>, sampai tidak ada lagi. Contoh: <code>"kOopi"</code> menghasilkan <code>"kpi"</code>.</p>
+<p><strong>Ide.</strong> Stack seperti pada soal 1047. Dalam ASCII, huruf besar dan kecil yang sama selalu berselisih 32.</p>
+<pre><code class="language-java">public String makeGood(String s) {
+    StringBuilder tumpukan = new StringBuilder();
+    for (char c : s.toCharArray()) {
+        int atas = tumpukan.length() - 1;
+        if (atas &gt;= 0 &amp;&amp; Math.abs(tumpukan.charAt(atas) - c) == 32) {
+            tumpukan.setLength(atas);
+        } else {
+            tumpukan.append(c);
+        }
+    }
+    return tumpukan.toString();
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(n).</p>
+<p><strong>Jebakan.</strong> Membandingkan dengan <code>equalsIgnoreCase</code> saja salah, karena <code>aa</code> bukan pasangan yang harus dihapus.</p>
+<h2 id="1556-thousand-separator">1556 · Thousand Separator</h2>
+<p><a href="https://leetcode.com/problems/thousand-separator/">Buka soal</a></p>
+<p><strong>Soal.</strong> Sisipkan titik sebagai pemisah ribuan. Contoh: 1234567 menjadi <code>"1.234.567"</code>.</p>
+<p><strong>Ide.</strong> Pengelompokan dimulai dari <strong>kanan</strong>, jadi sisipkan titik dari belakang setiap tiga digit.</p>
+<pre><code class="language-java">public String thousandSeparator(int n) {
+    StringBuilder sb = new StringBuilder(String.valueOf(n));
+    for (int i = sb.length() - 3; i &gt; 0; i -= 3) sb.insert(i, '.');
+    return sb.toString();
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> O(jumlah digit).</p>
+<p><strong>Jebakan.</strong> Syaratnya <code>i &gt; 0</code>, bukan <code>i &gt;= 0</code>. Bila tidak, 123 menjadi <code>".123"</code>.</p>
+<div class="admonition konteks">
+<p class="admonition-title">Titik, koma, atau spasi?</p>
+<p>Setiap negara punya kebiasaan sendiri. Untuk tulisan ilmiah, aturan lembaga ukuran internasional menyatakan bahwa kelompok tiga digit boleh dipisah dengan spasi, tetapi tidak pernah dengan titik atau koma<sup id="fnref:4"><a class="footnote-ref" href="#fn:4">4</a></sup>.</p>
+</div>
+<h2 id="1576-replace-all-s-to-avoid-consecutive-repeating-characters">1576 · Replace All ?'s to Avoid Consecutive Repeating Characters</h2>
+<p><a href="https://leetcode.com/problems/replace-all-s-to-avoid-consecutive-repeating-characters/">Buka soal</a></p>
+<p><strong>Soal.</strong> Ganti setiap <code>?</code> dengan huruf kecil sehingga tidak ada dua huruf sama yang bersebelahan.</p>
+<p><strong>Ide.</strong> Setiap posisi hanya punya dua tetangga. Jadi dari tiga huruf <code>a</code>, <code>b</code>, dan <code>c</code>, pasti ada satu yang bebas.</p>
+<pre><code class="language-java">public String modifyString(String s) {
+    char[] a = s.toCharArray();
+    for (int i = 0; i &lt; a.length; i++) {
+        if (a[i] != '?') continue;
+        char c = 'a';
+        while (i &gt; 0 &amp;&amp; a[i - 1] == c || i + 1 &lt; a.length &amp;&amp; a[i + 1] == c) c++;
+        a[i] = c;
+    }
+    return new String(a);
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(n).</p>
+<p><strong>Jebakan.</strong> Periksa juga tetangga <strong>kanan</strong>. Memilih yang berbeda dari kiri saja bisa bertabrakan dengan huruf berikutnya.</p>
+<h2 id="1592-rearrange-spaces-between-words">1592 · Rearrange Spaces Between Words</h2>
+<p><a href="https://leetcode.com/problems/rearrange-spaces-between-words/">Buka soal</a></p>
+<p><strong>Soal.</strong> Bagikan semua spasi secara merata di antara kata. Sisanya ditaruh di akhir. Contoh: <code>"  kopi  susu "</code> (5 spasi) menjadi <code>"kopi     susu"</code>.</p>
+<p><strong>Ide.</strong> Hitung spasi dan katanya. Setiap celah mendapat <code>spasi / (kata - 1)</code>, dan sisa baginya pindah ke akhir.</p>
+<pre><code class="language-java">public String reorderSpaces(String text) {
+    String[] kata = text.trim().split(&quot; +&quot;);
+    int spasi = text.length();
+    for (String k : kata) spasi -= k.length();
+    if (kata.length == 1) return kata[0] + &quot; &quot;.repeat(spasi);
+    int celah = kata.length - 1;
+    return String.join(&quot; &quot;.repeat(spasi / celah), kata) + &quot; &quot;.repeat(spasi % celah);
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(n).</p>
+<p><strong>Jebakan.</strong> Satu kata berarti nol celah, dan pembagian dengan nol menghentikan program. Tanpa <code>trim()</code>, spasi di depan menghasilkan kata kosong.</p>
+<h2 id="1614-maximum-nesting-depth-of-the-parentheses">1614 · Maximum Nesting Depth of the Parentheses</h2>
+<p><a href="https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/">Buka soal</a></p>
+<p><strong>Soal.</strong> Berapa lapis kurung terdalam dalam sebuah ekspresi yang sah? Contoh: <code>"(1+(2*3))"</code> menghasilkan 2.</p>
+<p><strong>Ide.</strong> Tambah satu saat kurung buka, kurangi satu saat kurung tutup, dan catat puncaknya.</p>
+<pre><code class="language-java">public int maxDepth(String s) {
+    int dalam = 0, terdalam = 0;
+    for (char c : s.toCharArray()) {
+        if (c == '(') terdalam = Math.max(terdalam, ++dalam);
+        else if (c == ')') dalam--;
+    }
+    return terdalam;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1).</p>
+<p><strong>Jebakan.</strong> Menghitung banyaknya <code>(</code> salah untuk <code>"(1)+(2)"</code>, yang kedalamannya hanya 1.</p>
+<h1 id="array-dan-pencarian">Array dan Pencarian</h1>
+<h2 id="1385-find-the-distance-value-between-two-arrays">1385 · Find the Distance Value Between Two Arrays</h2>
+<p><a href="https://leetcode.com/problems/find-the-distance-value-between-two-arrays/">Buka soal</a></p>
+<p><strong>Soal.</strong> Hitung berapa elemen <code>arr1</code> yang jaraknya <strong>lebih dari</strong> <code>d</code> terhadap semua elemen <code>arr2</code>. Contoh: <code>[1, 9]</code> dan <code>[4, 2]</code> dengan <code>d = 2</code> menghasilkan 1, yaitu angka 9.</p>
+<p><strong>Ide.</strong> Sebuah elemen <code>x</code> gagal bila ada anggota <code>arr2</code> di rentang <code>x - d</code> sampai <code>x + d</code>. Dengan <code>TreeSet</code>, cukup lihat anggota terkecil yang tidak kurang dari <code>x - d</code>. Bila anggota itu pun sudah melewati <code>x + d</code>, rentangnya kosong.</p>
+<pre><code class="language-java">public int findTheDistanceValue(int[] arr1, int[] arr2, int d) {
+    TreeSet&lt;Integer&gt; kedua = new TreeSet&lt;&gt;();
+    for (int y : arr2) kedua.add(y);
+    int jauh = 0;
+    for (int x : arr1) {
+        Integer terdekat = kedua.ceiling(x - d);
+        if (terdekat == null || terdekat &gt; x + d) jauh++;
+    }
+    return jauh;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O((m + n) log n), memori O(n). Dua loop bersarang O(m × n) juga diterima untuk 500 elemen.</p>
+<p><strong>Jebakan.</strong> Jarak tepat <code>d</code> dianggap dekat, jadi perbandingannya <code>&gt;</code>.</p>
+<h2 id="1389-create-target-array-in-the-given-order">1389 · Create Target Array in the Given Order</h2>
+<p><a href="https://leetcode.com/problems/create-target-array-in-the-given-order/">Buka soal</a></p>
+<p><strong>Soal.</strong> Sisipkan <code>nums[i]</code> di posisi <code>index[i]</code> satu per satu, sambil menggeser yang sudah ada. Contoh: <code>[7, 8, 9]</code> dengan <code>[0, 1, 1]</code> menghasilkan <code>[7, 9, 8]</code>.</p>
+<p><strong>Ide.</strong> <code>ArrayList.add(posisi, nilai)</code> melakukan persis operasi ini.</p>
+<pre><code class="language-java">public int[] createTargetArray(int[] nums, int[] index) {
+    List&lt;Integer&gt; daftar = new ArrayList&lt;&gt;();
+    for (int i = 0; i &lt; nums.length; i++) daftar.add(index[i], nums[i]);
+    int[] hasil = new int[nums.length];
+    for (int i = 0; i &lt; hasil.length; i++) hasil[i] = daftar.get(i);
+    return hasil;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n²) karena penggeseran, memori O(n).</p>
+<p><strong>Jebakan.</strong> Menulis <code>hasil[index[i]] = nums[i]</code> menimpa isi lama, bukan menggesernya.</p>
+<h2 id="1450-number-of-students-doing-homework-at-a-given-time">1450 · Number of Students Doing Homework at a Given Time</h2>
+<p><a href="https://leetcode.com/problems/number-of-students-doing-homework-at-a-given-time/">Buka soal</a></p>
+<p><strong>Soal.</strong> Diberi waktu mulai dan selesai setiap siswa, berapa yang sedang mengerjakan tugas pada waktu tertentu?</p>
+<p><strong>Ide.</strong> Hitung rentang yang memuat waktu itu.</p>
+<pre><code class="language-java">public int busyStudent(int[] startTime, int[] endTime, int queryTime) {
+    int sibuk = 0;
+    for (int i = 0; i &lt; startTime.length; i++) {
+        if (startTime[i] &lt;= queryTime &amp;&amp; queryTime &lt;= endTime[i]) sibuk++;
+    }
+    return sibuk;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1).</p>
+<p><strong>Jebakan.</strong> Kedua ujung rentangnya inklusif. Java juga tidak mengenal penulisan <code>a &lt;= x &lt;= b</code>.</p>
+<h2 id="1470-shuffle-the-array">1470 · Shuffle the Array</h2>
+<p><a href="https://leetcode.com/problems/shuffle-the-array/">Buka soal</a></p>
+<p><strong>Soal.</strong> Ubah <code>[x1, x2, ..., y1, y2, ...]</code> menjadi <code>[x1, y1, x2, y2, ...]</code>. Contoh: <code>[1, 2, 8, 9]</code> menghasilkan <code>[1, 8, 2, 9]</code>.</p>
+<p><strong>Ide.</strong> Elemen ke-<code>i</code> dari paruh pertama pindah ke <code>2i</code>, dan pasangannya ke <code>2i + 1</code>.</p>
+<pre><code class="language-java">public int[] shuffle(int[] nums, int n) {
+    int[] hasil = new int[2 * n];
+    for (int i = 0; i &lt; n; i++) {
+        hasil[2 * i] = nums[i];
+        hasil[2 * i + 1] = nums[n + i];
+    }
+    return hasil;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(n).</p>
+<p><strong>Jebakan.</strong> <code>n</code> adalah <strong>setengah</strong> panjang array.</p>
+<h2 id="1491-average-salary-excluding-the-minimum-and-maximum-salary">1491 · Average Salary Excluding the Minimum and Maximum Salary</h2>
+<p><a href="https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/">Buka soal</a></p>
+<p><strong>Soal.</strong> Hitung rata-rata gaji tanpa gaji tertinggi dan terendah.</p>
+<p><strong>Ide.</strong> Jumlahkan semuanya, lalu kurangi minimum dan maksimumnya.</p>
+<pre><code class="language-java">public double average(int[] salary) {
+    int min = Integer.MAX_VALUE, maks = 0, jumlah = 0;
+    for (int g : salary) {
+        jumlah += g;
+        min = Math.min(min, g);
+        maks = Math.max(maks, g);
+    }
+    return (double) (jumlah - min - maks) / (salary.length - 2);
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1).</p>
+<p><strong>Jebakan.</strong> Ubah ke <code>double</code> <strong>sebelum</strong> membagi. <code>(double) (a / b)</code> sudah terlanjur membuang pecahannya.</p>
+<h2 id="1534-count-good-triplets">1534 · Count Good Triplets</h2>
+<p><a href="https://leetcode.com/problems/count-good-triplets/">Buka soal</a></p>
+<p><strong>Soal.</strong> Hitung tiga posisi <code>i &lt; j &lt; k</code> yang ketiga selisih mutlaknya tidak melebihi <code>a</code>, <code>b</code>, dan <code>c</code>.</p>
+<p><strong>Ide.</strong> Dengan 100 elemen hanya ada 161.700 kombinasi. Coba semuanya, tetapi periksa pasangan pertama sebelum masuk ke loop ketiga.</p>
+<pre><code class="language-java">public int countGoodTriplets(int[] arr, int a, int b, int c) {
+    int n = arr.length, bagus = 0;
+    for (int i = 0; i &lt; n; i++) {
+        for (int j = i + 1; j &lt; n; j++) {
+            if (Math.abs(arr[i] - arr[j]) &gt; a) continue;
+            for (int k = j + 1; k &lt; n; k++) {
+                if (Math.abs(arr[j] - arr[k]) &lt;= b
+                        &amp;&amp; Math.abs(arr[i] - arr[k]) &lt;= c) bagus++;
+            }
+        }
+    }
+    return bagus;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n³), memori O(1).</p>
+<p><strong>Jebakan.</strong> Jangan mengurutkan array, karena urutan posisinya bagian dari syarat. Hitung dulu jumlah kombinasinya sebelum mencari solusi yang lebih rumit.</p>
+<h2 id="1539-kth-missing-positive-number">1539 · Kth Missing Positive Number</h2>
+<p><a href="https://leetcode.com/problems/kth-missing-positive-number/">Buka soal</a></p>
+<p><strong>Soal.</strong> Dari array naik berisi bilangan positif, cari bilangan positif ke-<code>k</code> yang <strong>tidak ada</strong>. Contoh: <code>[2, 3, 6]</code> dengan <code>k = 2</code> menghasilkan 4, karena yang hilang adalah 1, 4, 5, 7, ...</p>
+<p><strong>Ide.</strong> Bila tidak ada yang hilang, posisi <code>i</code> akan berisi <code>i + 1</code>. Jadi <code>arr[i] - (i + 1)</code> adalah banyaknya bilangan yang hilang sebelum <code>arr[i]</code>. Nilai ini tidak pernah turun, sehingga bisa dicari dengan binary search.</p>
+<pre><code class="language-java">public int findKthPositive(int[] arr, int k) {
+    int kiri = 0, kanan = arr.length;
+    while (kiri &lt; kanan) {
+        int tengah = kiri + (kanan - kiri) / 2;
+        if (arr[tengah] - (tengah + 1) &gt;= k) kanan = tengah;
+        else kiri = tengah + 1;
+    }
+    return kiri + k;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(log n), memori O(1).</p>
+<p><strong>Jebakan.</strong> Mengapa jawabannya <code>kiri + k</code>? Ada tepat <code>kiri</code> elemen array yang lebih kecil dari jawabannya, ditambah <code>k</code> bilangan yang hilang (termasuk jawabannya sendiri).</p>
+<h1 id="matriks-dan-simulasi">Matriks dan Simulasi</h1>
+<h2 id="1380-lucky-numbers-in-a-matrix">1380 · Lucky Numbers in a Matrix</h2>
+<p><a href="https://leetcode.com/problems/lucky-numbers-in-a-matrix/">Buka soal</a></p>
+<p><strong>Soal.</strong> Cari angka yang terkecil di barisnya sekaligus terbesar di kolomnya. Semua angka berbeda.</p>
+<p><strong>Ide.</strong> Setiap baris hanya punya satu calon, yaitu minimumnya. Periksa calon itu terhadap kolomnya.</p>
+<pre><code class="language-java">public List&lt;Integer&gt; luckyNumbers(int[][] matrix) {
+    List&lt;Integer&gt; hasil = new ArrayList&lt;&gt;();
+    for (int[] baris : matrix) {
+        int k = 0;
+        for (int j = 1; j &lt; baris.length; j++) {
+            if (baris[j] &lt; baris[k]) k = j;
+        }
+        boolean terbesar = true;
+        for (int[] lain : matrix) {
+            if (lain[k] &gt; baris[k]) terbesar = false;
+        }
+        if (terbesar) hasil.add(baris[k]);
+    }
+    return hasil;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(m × (m + n)), memori O(1) di luar hasil.</p>
+<p><strong>Jebakan.</strong> Paling banyak ada satu angka seperti ini, walaupun soal meminta daftar. Bila ada dua, <code>a</code> dan <code>b</code>, maka <code>a</code> lebih kecil dari angka di pertemuan baris <code>a</code> dan kolom <code>b</code>, yang lebih kecil dari <code>b</code>. Alasan yang sama dari arah sebaliknya memberi <code>b &lt; a</code>, sebuah pertentangan.</p>
+<h2 id="1572-matrix-diagonal-sum">1572 · Matrix Diagonal Sum</h2>
+<p><a href="https://leetcode.com/problems/matrix-diagonal-sum/">Buka soal</a></p>
+<p><strong>Soal.</strong> Jumlahkan kedua diagonal matriks persegi, dengan sel tengah dihitung sekali.</p>
+<p><strong>Ide.</strong> Satu loop cukup: baris <code>i</code> menyumbang kolom <code>i</code> dan kolom <code>n - 1 - i</code>.</p>
+<pre><code class="language-java">public int diagonalSum(int[][] mat) {
+    int n = mat.length, jumlah = 0;
+    for (int i = 0; i &lt; n; i++) {
+        jumlah += mat[i][i];
+        if (i != n - 1 - i) jumlah += mat[i][n - 1 - i];
+    }
+    return jumlah;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1).</p>
+<p><strong>Jebakan.</strong> Sel tengah hanya terhitung ganda bila <code>n</code> ganjil.</p>
+<h2 id="1582-special-positions-in-a-binary-matrix">1582 · Special Positions in a Binary Matrix</h2>
+<p><a href="https://leetcode.com/problems/special-positions-in-a-binary-matrix/">Buka soal</a></p>
+<p><strong>Soal.</strong> Hitung angka 1 yang menjadi satu-satunya angka 1 di baris dan kolomnya.</p>
+<p><strong>Ide.</strong> Hitung dulu banyaknya angka 1 di setiap baris dan setiap kolom. Setelah itu, setiap sel diperiksa dalam O(1).</p>
+<pre><code class="language-java">public int numSpecial(int[][] mat) {
+    int m = mat.length, n = mat[0].length;
+    int[] baris = new int[m], kolom = new int[n];
+    for (int i = 0; i &lt; m; i++) {
+        for (int j = 0; j &lt; n; j++) {
+            baris[i] += mat[i][j];
+            kolom[j] += mat[i][j];
+        }
+    }
+    int spesial = 0;
+    for (int i = 0; i &lt; m; i++) {
+        for (int j = 0; j &lt; n; j++) {
+            if (mat[i][j] == 1 &amp;&amp; baris[i] == 1 &amp;&amp; kolom[j] == 1) spesial++;
+        }
+    }
+    return spesial;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(m × n), memori O(m + n).</p>
+<p><strong>Jebakan.</strong> Sel berisi 0 di baris dan kolom yang masing-masing punya satu angka 1 bukan posisi spesial. Cek <code>mat[i][j] == 1</code> tetap wajib.</p>
+<h2 id="1436-destination-city">1436 · Destination City</h2>
+<p><a href="https://leetcode.com/problems/destination-city/">Buka soal</a></p>
+<p><strong>Soal.</strong> Dari daftar perjalanan <code>[asal, tujuan]</code> yang membentuk satu garis, temukan kota terakhir.</p>
+<p><strong>Ide.</strong> Kota terakhir tidak pernah menjadi asal.</p>
+<pre><code class="language-java">public String destCity(List&lt;List&lt;String&gt;&gt; paths) {
+    Set&lt;String&gt; asal = new HashSet&lt;&gt;();
+    for (List&lt;String&gt; p : paths) asal.add(p.get(0));
+    for (List&lt;String&gt; p : paths) {
+        if (!asal.contains(p.get(1))) return p.get(1);
+    }
+    return &quot;&quot;;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n) rata-rata, memori O(n).</p>
+<p><strong>Jebakan.</strong> Daftarnya tidak berurutan, jadi mengambil tujuan pada baris terakhir salah.</p>
+<h2 id="1496-path-crossing">1496 · Path Crossing</h2>
+<p><a href="https://leetcode.com/problems/path-crossing/">Buka soal</a></p>
+<p><strong>Soal.</strong> Berjalan mengikuti huruf <code>N</code>, <code>S</code>, <code>E</code>, <code>W</code> dari titik asal. Apakah ada titik yang dikunjungi dua kali?</p>
+<p><strong>Ide.</strong> Simpan semua titik yang pernah dikunjungi dalam set. Agar mudah disimpan, gabungkan kedua koordinat menjadi satu angka.</p>
+<pre><code class="language-java">public boolean isPathCrossing(String path) {
+    Set&lt;Integer&gt; dikunjungi = new HashSet&lt;&gt;();
+    int x = 0, y = 0;
+    dikunjungi.add(0);
+    for (char c : path.toCharArray()) {
+        if (c == 'N') y++;
+        else if (c == 'S') y--;
+        else if (c == 'E') x++;
+        else x--;
+        if (!dikunjungi.add(x * 20001 + y)) return true;
+    }
+    return false;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n) rata-rata, memori O(n).</p>
+<p><strong>Jebakan.</strong> Titik asal harus dimasukkan sejak awal. Memasukkan <code>int[]</code> ke <code>HashSet</code> tidak bekerja, karena array dibandingkan menurut identitasnya. Pengalinya 20001 karena <code>y</code> punya 20.001 kemungkinan nilai, dari −10.000 sampai 10.000.</p>
+<h2 id="1560-most-visited-sector-in-a-circular-track">1560 · Most Visited Sector in a Circular Track</h2>
+<p><a href="https://leetcode.com/problems/most-visited-sector-in-a-circular-track/">Buka soal</a></p>
+<p><strong>Soal.</strong> Pelari mengelilingi lintasan <code>n</code> sektor dan berhenti di sektor-sektor <code>rounds</code>. Sektor mana yang paling sering dilewati?</p>
+<p><strong>Ide.</strong> Seluruh perjalanan adalah satu lintasan panjang. Setiap putaran penuh menambah satu untuk <strong>semua</strong> sektor, jadi tidak mengubah perbandingannya. Yang membedakan hanya potongan dari sektor awal ke sektor akhir.</p>
+<pre><code class="language-java">public List&lt;Integer&gt; mostVisited(int n, int[] rounds) {
+    int awal = rounds[0], akhir = rounds[rounds.length - 1];
+    List&lt;Integer&gt; hasil = new ArrayList&lt;&gt;();
+    for (int s = 1; s &lt;= n; s++) {
+        boolean dilewati = awal &lt;= akhir
+            ? awal &lt;= s &amp;&amp; s &lt;= akhir
+            : s &lt;= akhir || s &gt;= awal;
+        if (dilewati) hasil.add(s);
+    }
+    return hasil;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), tidak bergantung pada banyaknya putaran. Memori O(1) di luar hasil.</p>
+<p><strong>Jebakan.</strong> Bila <code>awal &gt; akhir</code>, potongannya melewati garis awal, tetapi hasilnya tetap harus terurut naik.</p>
+<h2 id="1598-crawler-log-folder">1598 · Crawler Log Folder</h2>
+<p><a href="https://leetcode.com/problems/crawler-log-folder/">Buka soal</a></p>
+<p><strong>Soal.</strong> Dari catatan perpindahan folder, berapa kali <code>../</code> diperlukan untuk kembali ke folder utama? Contoh: <code>["a/", "b/", "../"]</code> menghasilkan 1.</p>
+<p><strong>Ide.</strong> Nama foldernya tidak penting, hanya kedalamannya.</p>
+<pre><code class="language-java">public int minOperations(String[] logs) {
+    int dalam = 0;
+    for (String log : logs) {
+        if (log.equals(&quot;../&quot;)) dalam = Math.max(0, dalam - 1);
+        else if (!log.equals(&quot;./&quot;)) dalam++;
+    }
+    return dalam;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1).</p>
+<p><strong>Jebakan.</strong> <code>../</code> di folder utama tidak berpengaruh, jadi kedalamannya tidak boleh negatif.</p>
+<h2 id="1603-design-parking-system">1603 · Design Parking System</h2>
+<p><a href="https://leetcode.com/problems/design-parking-system/">Buka soal</a></p>
+<p><strong>Soal.</strong> Buat sistem parkir dengan tempat besar, sedang, dan kecil yang jumlahnya terbatas. <code>addCar(jenis)</code> mengembalikan apakah mobil itu mendapat tempat.</p>
+<p><strong>Ide.</strong> Jenisnya bernomor 1 sampai 3, jadi langsung jadikan indeks array.</p>
+<pre><code class="language-java">class ParkingSystem {
+    private final int[] kosong;
+
+    public ParkingSystem(int big, int medium, int small) {
+        kosong = new int[] {0, big, medium, small};
+    }
+
+    public boolean addCar(int carType) {
+        if (kosong[carType] == 0) return false;
+        kosong[carType]--;
+        return true;
+    }
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> O(1) untuk setiap operasi.</p>
+<p><strong>Jebakan.</strong> Mobil kecil tidak boleh mengambil tempat besar, walaupun kelihatannya muat.</p>
+<h1 id="matematika-bit-dan-pohon">Matematika, Bit, dan Pohon</h1>
+<h2 id="1486-xor-operation-in-an-array">1486 · XOR Operation in an Array</h2>
+<p><a href="https://leetcode.com/problems/xor-operation-in-an-array/">Buka soal</a></p>
+<p><strong>Soal.</strong> Hitung XOR dari <code>start</code>, <code>start + 2</code>, <code>start + 4</code>, dan seterusnya sebanyak <code>n</code> suku. Contoh: <code>n = 3</code> dan <code>start = 1</code> menghasilkan 1 ^ 3 ^ 5 = 7.</p>
+<p><strong>Ide.</strong> Tidak perlu membuat arraynya. Hitung setiap suku saat dibutuhkan.</p>
+<pre><code class="language-java">public int xorOperation(int n, int start) {
+    int hasil = 0;
+    for (int i = 0; i &lt; n; i++) hasil ^= start + 2 * i;
+    return hasil;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(1).</p>
+<p><strong>Jebakan.</strong> Di Java, <code>+</code> dikerjakan lebih dulu daripada <code>^</code>. Pada ekspresi yang lebih panjang, pakai tanda kurung agar jelas.</p>
+<h2 id="1518-water-bottles">1518 · Water Bottles</h2>
+<p><a href="https://leetcode.com/problems/water-bottles/">Buka soal</a></p>
+<p><strong>Soal.</strong> <code>numExchange</code> botol kosong bisa ditukar dengan satu botol penuh. Berapa botol yang bisa diminum? Contoh: 5 botol dengan penukaran 3 menghasilkan 7.</p>
+<p><strong>Ide.</strong> Setiap penukaran mengurangi botol kosong sebanyak <code>numExchange - 1</code>, karena botol barunya juga menjadi kosong setelah diminum. Penukaran terakhir terjadi saat botol kosong masih cukup, sehingga satu botol selalu tersisa.</p>
+<pre><code class="language-java">public int numWaterBottles(int numBottles, int numExchange) {
+    return numBottles + (numBottles - 1) / (numExchange - 1);
+}
+</code></pre>
+<p>Versi simulasinya lebih mudah diyakini:</p>
+<pre><code class="language-java">public int numWaterBottles(int numBottles, int numExchange) {
+    int diminum = numBottles, kosong = numBottles;
+    while (kosong &gt;= numExchange) {
+        int baru = kosong / numExchange;
+        diminum += baru;
+        kosong = kosong % numExchange + baru;
+    }
+    return diminum;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> O(1) untuk rumus, O(log n) untuk simulasi.</p>
+<p><strong>Jebakan.</strong> Rumus tanpa <code>- 1</code> di pembilang salah saat hasil baginya pas. Dengan 3 botol dan penukaran 2, jawabannya 5, bukan 6.</p>
+<h2 id="1523-count-odd-numbers-in-an-interval-range">1523 · Count Odd Numbers in an Interval Range</h2>
+<p><a href="https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/">Buka soal</a></p>
+<p><strong>Soal.</strong> Berapa bilangan ganjil di antara <code>low</code> dan <code>high</code>, inklusif?</p>
+<p><strong>Ide.</strong> Pakai pengurangan dua awalan. Bilangan ganjil dari 1 sampai <code>x</code> ada <code>(x + 1) / 2</code>. Kurangi dengan yang berada di bawah <code>low</code>, yaitu <code>low / 2</code>.</p>
+<pre><code class="language-java">public int countOdds(int low, int high) {
+    return (high + 1) / 2 - low / 2;
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> O(1).</p>
+<p><strong>Jebakan.</strong> Rumus <code>(high - low) / 2 + 1</code> salah bila kedua ujungnya genap. Untuk 2 sampai 4, hanya ada satu bilangan ganjil.</p>
+<h2 id="1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree">1379 · Find a Corresponding Node of a Binary Tree in a Clone of That Tree</h2>
+<p><a href="https://leetcode.com/problems/find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree/">Buka soal</a></p>
+<p><strong>Soal.</strong> Diberi sebuah pohon, salinannya, dan sebuah node di pohon asli, kembalikan node yang sama di pohon salinan.</p>
+<p><strong>Ide.</strong> Kedua pohon berbentuk sama. Telusuri keduanya <strong>bersamaan</strong>. Saat pohon asli tiba di <code>target</code>, pohon salinan berada tepat di jawabannya.</p>
+<pre><code class="language-java">public final TreeNode getTargetCopy(final TreeNode original,
+        final TreeNode cloned, final TreeNode target) {
+    if (original == null || original == target) return cloned;
+    TreeNode kiri = getTargetCopy(original.left, cloned.left, target);
+    return kiri != null ? kiri
+        : getTargetCopy(original.right, cloned.right, target);
+}
+</code></pre>
+<p><strong>Kompleksitas.</strong> Waktu O(n), memori O(h).</p>
+<p><strong>Jebakan.</strong> Bandingkan <strong>referensi</strong> (<code>==</code>), bukan nilai. Dengan begitu solusinya tetap benar walaupun ada nilai kembar, yang menjadi pertanyaan lanjutan soal ini.</p>
+<h1 id="rencana-latihan">Rencana Latihan</h1>
+<p>Dua soal baru per hari kerja selama lima minggu, dengan akhir pekan untuk mengulang.</p>
+<table>
+<thead>
+<tr>
+<th>Minggu</th>
+<th>Soal baru</th>
+<th>Fokus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1365, 1370, 1394, 1399, 1403, 1460, 1464, 1502, 1512, 1608</td>
+<td>Hitungan dan pengurutan</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1480, 1413, 1422, 1588, 1431, 1437, 1446, 1550, 1475, 1566</td>
+<td>Prefix dan satu lintasan</td>
+</tr>
+<tr>
+<td>3</td>
+<td>1374, 1408, 1417, 1455, 1507, 1528, 1544, 1556, 1576, 1592</td>
+<td>String</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1614, 1385, 1389, 1450, 1470, 1491, 1534, 1539, 1380, 1572</td>
+<td>Array dan pencarian</td>
+</tr>
+<tr>
+<td>5</td>
+<td>1582, 1436, 1496, 1560, 1598, 1603, 1486, 1518, 1523, 1379</td>
+<td>Simulasi dan matematika</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition praktik">
+<p class="admonition-title">Delapan soal yang wajib otomatis</p>
+<p>Bila waktu terbatas, dahulukan 1365, 1379, 1413, 1475, 1496, 1539, 1544, dan 1588. Pemilihan ini adalah penilaian penyusun: masing-masing membawa teknik yang akan sering dipakai ulang di soal Medium.</p>
+</div>
+<h1 id="indeks-nomor-soal">Indeks Nomor Soal</h1>
+<table>
+<thead>
+<tr>
+<th>No</th>
+<th>Soal</th>
+<th>Bab</th>
+<th>Ide inti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1365</td>
+<td>Smaller Than the Current Number</td>
+<td>Hitungan</td>
+<td>hitungan kumulatif</td>
+</tr>
+<tr>
+<td>1370</td>
+<td>Increasing Decreasing String</td>
+<td>Hitungan</td>
+<td>sapu 26 huruf bolak-balik</td>
+</tr>
+<tr>
+<td>1374</td>
+<td>Characters That Have Odd Counts</td>
+<td>String</td>
+<td>n − 1 dan 1</td>
+</tr>
+<tr>
+<td>1379</td>
+<td>Corresponding Node in a Clone</td>
+<td>Pohon</td>
+<td>telusuri dua pohon bersamaan</td>
+</tr>
+<tr>
+<td>1380</td>
+<td>Lucky Numbers in a Matrix</td>
+<td>Matriks</td>
+<td>minimum baris, cek kolom</td>
+</tr>
+<tr>
+<td>1385</td>
+<td>Distance Value Between Two Arrays</td>
+<td>Pencarian</td>
+<td>TreeSet ceiling</td>
+</tr>
+<tr>
+<td>1389</td>
+<td>Create Target Array</td>
+<td>Array</td>
+<td>sisipkan ke ArrayList</td>
+</tr>
+<tr>
+<td>1394</td>
+<td>Find Lucky Integer</td>
+<td>Hitungan</td>
+<td>periksa dari terbesar</td>
+</tr>
+<tr>
+<td>1399</td>
+<td>Count Largest Group</td>
+<td>Hitungan</td>
+<td>jumlah digit dari i / 10</td>
+</tr>
+<tr>
+<td>1403</td>
+<td>Minimum Subsequence</td>
+<td>Pengurutan</td>
+<td>ambil dari terbesar</td>
+</tr>
+<tr>
+<td>1408</td>
+<td>String Matching in an Array</td>
+<td>String</td>
+<td>contains semua pasangan</td>
+</tr>
+<tr>
+<td>1413</td>
+<td>Minimum Start Value</td>
+<td>Prefix</td>
+<td>titik terendah lintasan</td>
+</tr>
+<tr>
+<td>1417</td>
+<td>Reformat The String</td>
+<td>String</td>
+<td>kelompok terbanyak di genap</td>
+</tr>
+<tr>
+<td>1422</td>
+<td>Maximum Score After Splitting</td>
+<td>Prefix</td>
+<td>pindahkan satu per satu</td>
+</tr>
+<tr>
+<td>1431</td>
+<td>Kids With Candies</td>
+<td>Lintasan</td>
+<td>bandingkan dengan maksimum</td>
+</tr>
+<tr>
+<td>1436</td>
+<td>Destination City</td>
+<td>Simulasi</td>
+<td>tidak pernah menjadi asal</td>
+</tr>
+<tr>
+<td>1437</td>
+<td>1's at Least K Places Away</td>
+<td>Lintasan</td>
+<td>ingat posisi terakhir</td>
+</tr>
+<tr>
+<td>1446</td>
+<td>Consecutive Characters</td>
+<td>Lintasan</td>
+<td>panjang deretan</td>
+</tr>
+<tr>
+<td>1450</td>
+<td>Students Doing Homework</td>
+<td>Array</td>
+<td>rentang inklusif</td>
+</tr>
+<tr>
+<td>1455</td>
+<td>Prefix of Any Word</td>
+<td>String</td>
+<td>startsWith</td>
+</tr>
+<tr>
+<td>1460</td>
+<td>Equal by Reversing Subarrays</td>
+<td>Hitungan</td>
+<td>isi yang sama</td>
+</tr>
+<tr>
+<td>1464</td>
+<td>Maximum Product of Two Elements</td>
+<td>Pengurutan</td>
+<td>dua terbesar</td>
+</tr>
+<tr>
+<td>1470</td>
+<td>Shuffle the Array</td>
+<td>Array</td>
+<td>pemetaan 2i dan 2i + 1</td>
+</tr>
+<tr>
+<td>1475</td>
+<td>Final Prices</td>
+<td>Lintasan</td>
+<td>monotonic stack</td>
+</tr>
+<tr>
+<td>1480</td>
+<td>Running Sum</td>
+<td>Prefix</td>
+<td>tambah yang sebelumnya</td>
+</tr>
+<tr>
+<td>1486</td>
+<td>XOR Operation</td>
+<td>Bit</td>
+<td>hitung suku langsung</td>
+</tr>
+<tr>
+<td>1491</td>
+<td>Average Salary</td>
+<td>Array</td>
+<td>jumlah − min − maks</td>
+</tr>
+<tr>
+<td>1496</td>
+<td>Path Crossing</td>
+<td>Simulasi</td>
+<td>set titik</td>
+</tr>
+<tr>
+<td>1502</td>
+<td>Arithmetic Progression</td>
+<td>Pengurutan</td>
+<td>selisih tetangga tetap</td>
+</tr>
+<tr>
+<td>1507</td>
+<td>Reformat Date</td>
+<td>String</td>
+<td>indeks singkatan bulan</td>
+</tr>
+<tr>
+<td>1512</td>
+<td>Number of Good Pairs</td>
+<td>Hitungan</td>
+<td>pasangan yang sudah lewat</td>
+</tr>
+<tr>
+<td>1518</td>
+<td>Water Bottles</td>
+<td>Matematika</td>
+<td>berkurang E − 1 per tukar</td>
+</tr>
+<tr>
+<td>1523</td>
+<td>Count Odd Numbers</td>
+<td>Matematika</td>
+<td>selisih dua awalan</td>
+</tr>
+<tr>
+<td>1528</td>
+<td>Shuffle String</td>
+<td>String</td>
+<td>tulis ke tujuan</td>
+</tr>
+<tr>
+<td>1534</td>
+<td>Count Good Triplets</td>
+<td>Array</td>
+<td>tiga loop dengan pangkas</td>
+</tr>
+<tr>
+<td>1539</td>
+<td>Kth Missing Positive</td>
+<td>Pencarian</td>
+<td>banyak yang hilang monoton</td>
+</tr>
+<tr>
+<td>1544</td>
+<td>Make The String Great</td>
+<td>String</td>
+<td>stack, selisih 32</td>
+</tr>
+<tr>
+<td>1550</td>
+<td>Three Consecutive Odds</td>
+<td>Lintasan</td>
+<td>panjang deretan</td>
+</tr>
+<tr>
+<td>1556</td>
+<td>Thousand Separator</td>
+<td>String</td>
+<td>sisipkan dari belakang</td>
+</tr>
+<tr>
+<td>1560</td>
+<td>Most Visited Sector</td>
+<td>Simulasi</td>
+<td>hanya awal dan akhir</td>
+</tr>
+<tr>
+<td>1566</td>
+<td>Detect Pattern</td>
+<td>Lintasan</td>
+<td>bandingkan jarak m</td>
+</tr>
+<tr>
+<td>1572</td>
+<td>Matrix Diagonal Sum</td>
+<td>Matriks</td>
+<td>dua kolom per baris</td>
+</tr>
+<tr>
+<td>1576</td>
+<td>Replace All Question Marks</td>
+<td>String</td>
+<td>tiga huruf cukup</td>
+</tr>
+<tr>
+<td>1582</td>
+<td>Special Positions</td>
+<td>Matriks</td>
+<td>hitungan baris dan kolom</td>
+</tr>
+<tr>
+<td>1588</td>
+<td>Odd Length Subarrays</td>
+<td>Prefix</td>
+<td>sumbangan tiap elemen</td>
+</tr>
+<tr>
+<td>1592</td>
+<td>Rearrange Spaces</td>
+<td>String</td>
+<td>bagi rata, sisa di akhir</td>
+</tr>
+<tr>
+<td>1598</td>
+<td>Crawler Log Folder</td>
+<td>Simulasi</td>
+<td>kedalaman minimal 0</td>
+</tr>
+<tr>
+<td>1603</td>
+<td>Design Parking System</td>
+<td>Simulasi</td>
+<td>jenis sebagai indeks</td>
+</tr>
+<tr>
+<td>1608</td>
+<td>Special Array</td>
+<td>Hitungan</td>
+<td>jumlah dari kanan</td>
+</tr>
+<tr>
+<td>1614</td>
+<td>Maximum Nesting Depth</td>
+<td>String</td>
+<td>puncak penghitung</td>
+</tr>
+</tbody>
+</table>
+<h1 id="glosarium">Glosarium</h1>
+<ul>
+<li><strong>Amortized</strong>: biaya rata-rata per operasi bila seluruh rangkaian operasi dihitung bersama.</li>
+<li><strong>Hitungan kumulatif</strong>: tabel yang setiap selnya memuat jumlah semua hitungan sampai nilai itu.</li>
+<li><strong>Monotonic stack</strong>: stack yang isinya dijaga selalu naik atau selalu turun, dipakai untuk mencari tetangga terdekat yang lebih besar atau lebih kecil.</li>
+<li><strong>Prefix sum</strong>: jumlah semua elemen dari awal sampai posisi tertentu.</li>
+<li><strong>Subarray</strong>: potongan berurutan dari sebuah array.</li>
+<li><strong>Subsequence</strong>: hasil menghapus sebagian elemen tanpa mengubah urutan sisanya.</li>
+<li><strong>Teknik sumbangan</strong>: menghitung berapa kali setiap elemen ikut dalam jawaban, lalu menjumlahkannya.</li>
+</ul>
+<h1 id="kesimpulan">Kesimpulan</h1>
+<p>Setelah 300 soal, yang membedakan bukan lagi tahu atau tidaknya sebuah solusi, melainkan <strong>tahu solusi mana yang cukup</strong>. Count Good Triplets memang layak diselesaikan dengan tiga loop. Final Prices layak diselesaikan dengan monotonic stack, bukan karena batasnya menuntut, tetapi karena polanya akan kembali.</p>
+<p>Pelajaran kedua adalah <strong>membalik pertanyaan</strong>. Sum of All Odd Length Subarrays menjadi mudah ketika kita berhenti bertanya "berapa jumlah potongan ini?" dan mulai bertanya "berapa kali angka ini terpakai?". Destination City juga begitu: daripada mengikuti perjalanannya, cari kota yang tidak pernah ditinggalkan.</p>
+<p>Pelajaran ketiga adalah <strong>membuang yang saling meniadakan</strong>. Putaran penuh di lintasan lari dan nama-nama folder di log tidak memengaruhi jawaban. Semakin banyak yang bisa diabaikan, semakin sedikit yang bisa salah.</p>
+<p>Volume 07 melanjutkan ke soal 1619–1869.</p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:1">
+<p>Doocs, <em>leetcode</em> (metadata soal <code>solution/result.json</code>), diakses 24 Desember 2026. <a href="https://github.com/doocs/leetcode">https://github.com/doocs/leetcode</a>&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:2">
+<p>Baeldung, <em>Monotonic Stack</em> dan <em>Next Smaller Element</em>. <a href="https://www.baeldung.com/cs/monotonic-stack">https://www.baeldung.com/cs/monotonic-stack</a> dan <a href="https://www.baeldung.com/cs/next-smaller-element-array">https://www.baeldung.com/cs/next-smaller-element-array</a>&#160;<a class="footnote-backref" href="#fnref:2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:3">
+<p>Real Python, <em>ISO 8601</em>. <a href="https://realpython.com/ref/computer-science-glossary/iso-8601/">https://realpython.com/ref/computer-science-glossary/iso-8601/</a>&#160;<a class="footnote-backref" href="#fnref:3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:4">
+<p>CIPM, <em>Recommendation 2 (2003)</em>, yang mengutip Resolusi 7 CGPM ke-9 (1948), BIPM. <a href="https://www.bipm.org/web/guest/committees/ci/cipm/92-2003/resolution-2">https://www.bipm.org/web/guest/committees/ci/cipm/92-2003/resolution-2</a>&#160;<a class="footnote-backref" href="#fnref:4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
