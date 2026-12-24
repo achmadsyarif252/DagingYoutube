@@ -3,5 +3,6 @@
   "judul": "Mastering LeetCode Easy Java 01: 50 Soal Klasik",
   "subjudul": "50 soal algoritma Easy pertama yang gratis di LeetCode, dikelompokkan per pola: hash map, dua pointer, string, stack, linked list, binary search, digit, bit, DP dasar, dan pohon biner, lengkap dengan kode Java yang sudah diuji",
   "kode": "topik-mastering-leetcode-easy-java-01",
-  "tanggal": "2026-12-24"
+  "tanggal": "2026-12-24",
+  "tanpa_audio": true
 }
